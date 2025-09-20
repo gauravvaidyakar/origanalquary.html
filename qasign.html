@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    #navbar{
+    background-color: yellow;
+    padding: 10px;
+
+
+    }
+
+    #big{
+    /* border: 2px solid; */
+    height: 500px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+
+    }
+
+    #red{
+    /* border: 2px solid blueviolet; */
+    background-color: red;
+    height: 100%;
+    width: 45%;
+
+    }
+
+    #green{
+    /* border: 2px solid rgb(184, 11, 161); */
+    background-color: rgb(138, 196, 51);
+    height: 100%;
+    width: 45%;
+
+
+    }
+
+
+    /* mobile screen */
+    @media all and (min-width:320px) and (max-width:480px){
+    #big{
+    display: block;
+
+    }
+
+    #red{
+        width: 100%;
+    }
+
+    #green{
+    width: 100%;
+
+
+    }
+
+
+    }
+    </style>
+</head>
+<body>
+    <div id="navbar"><h2>navigation</h2></div>
+
+    <div id="big">
+    <div id="red"> <h2>left-box</h2></div>
+
+    <div id="green"> <h2>right-box</h2></div>
+
+
+
+    </div>
+</body>
+</html>
